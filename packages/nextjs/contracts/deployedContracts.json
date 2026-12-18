@@ -1,0 +1,76 @@
+{
+  "31337": {
+    "VoteChain": {
+      "address": "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
+      "abi": [
+        {
+          "type": "event",
+          "anonymous": false,
+          "name": "VoteCast",
+          "inputs": [
+            {
+              "type": "address",
+              "name": "voter",
+              "indexed": true
+            },
+            {
+              "type": "bool",
+              "name": "support",
+              "indexed": false
+            }
+          ]
+        },
+        {
+          "type": "function",
+          "name": "hasVoted",
+          "constant": true,
+          "stateMutability": "view",
+          "payable": false,
+          "inputs": [
+            {
+              "type": "address",
+              "name": "voter"
+            }
+          ],
+          "outputs": [
+            {
+              "type": "bool",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "type": "function",
+          "name": "results",
+          "constant": true,
+          "stateMutability": "view",
+          "payable": false,
+          "inputs": [],
+          "outputs": [
+            {
+              "type": "uint256",
+              "name": ""
+            },
+            {
+              "type": "uint256",
+              "name": ""
+            }
+          ]
+        },
+        {
+          "type": "function",
+          "name": "vote",
+          "constant": false,
+          "payable": false,
+          "inputs": [
+            {
+              "type": "bool",
+              "name": "support"
+            }
+          ],
+          "outputs": []
+        }
+      ]
+    }
+  }
+}
